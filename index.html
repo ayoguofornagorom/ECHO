@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ECHO</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+    </style>
+  </head>
+  <body
+    class="max-w-[375px] w-full m-auto bg-[#FCFFFD] md:max-w-[1440px] md:w-full md:m-auto"
+  >
+    <!-- ####################### NAV ####################### -->
+    <nav
+      class="flex items-center justify-between fixed z-4 bg-[#FCFFFD] w-[375px] p-4 md:hidden"
+    >
+      <div>
+        <img src="/mobile/Frame 33.png" alt="" />
+      </div>
+
+      <div class="flex gap-[17px]">
+        <a
+          href="#"
+          class="font-[Raleway] font-medium text-[18px] text-[#181D27]"
+          >English</a
+        >
+        <img src="/mobile/arrow-down.png" alt="" />
+        <img src="/mobile/menu.png" alt="" />
+      </div>
+    </nav>
+
+    <!-- ####################### HERO ####################### -->
+    <header
+      class="flex flex-col gap-[23px] justify-center items-start text-center relative overflow-hidden h-[450px] md:hidden"
+    >
+      <img src="/mobile/Frame 10.png" alt="" class="absolute z-1" />
+      <div class="z-2 flex flex-col gap-[16px]">
+        <h1
+          class="text-[30px] font-bold leading-[40px] font-[Raleway] leading-[38px] text-[#DDFDE4]"
+        >
+          Empowering Citizens, Strengthening Governance in
+          <span class="bg-[#CA7F4D] rounded-[11px] py-[2px] px-[10px] text-bold"
+            >Ekiti</span
+          >
+        </h1>
+        <p
+          class="text-[#DDFDE4] font-[Raleway] font-medium text-[18px] px-[10px] leading-[28px]"
+        >
+          Building a transparent, inclusive Ekiti where public services are
+          accessible and citizens play an active role in governance.
+        </p>
+
+        <div class="flex flex-col gap-[16px]">
+          <button
+            class="text-[#FFFFFF] py-[11px] px-[42px] rounded-[6px] bg-[#039122]"
+          >
+            Sign Up
+          </button>
+          <button
+            class="text-[#CA7F4D] border-[1px] py-[11px] px-[42px] rounded-[6px] font-[Raleway] font-medium text-[18px]"
+          >
+            Sign In
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ################################# SEC-ONE ############################### -->
+    <section
+      class="flex flex-col justify-content items-center gap-[20px] md:hidden"
+    >
+      <div
+        class="flex flex-col gap-[30px] justify-center items-center text-center"
+      >
+        <h4 class="font-[Raleway] font-bold text-[14px] leading-[20px]">
+          FEATURES
+        </h4>
+        <p
+          class="text-[#CA7F4D] font-[Raleway] font-bold text-[20px] leading-[20px]"
+        >
+          Your Gateway to Smarter Civic Engagement
+        </p>
+        <p
+          class="text-[#414651] font-[Raleway] font-medium text-[16px] px-[20px] leading-[24px]"
+        >
+          Explore local initiatives, share feedback, and get real-time
+          updates—all in one simple app.
+        </p>
+      </div>
+
+      <div
+        class="flex flex-col justify-center items-center text-center gap-[20px] rounded-[15px] py-[15px] px-[15px]"
+      >
+        <img src="/mobile/Frame 4.png" alt="" />
+        <h2
+          class="font-[Raleway] font-semibold text-[20px] leading-[30px] text-[#181D27] px-[20px]"
+        >
+          Share your experience & feedback
+        </h2>
+        <p
+          class="font-[Raleway] font-medium text-[14px] leading-[24px] text-[#414651] px-[20px]"
+        >
+          Your voice matters. Tell us what’s working and what needs
+          attention—your feedback helps shape better policies and services.
+        </p>
+      </div>
+
+      <div
+        class="flex flex-col justify-center items-center text-center gap-[20px] rounded-[15px] py-[15px] px-[15px]"
+      >
+        <img src="/mobile/Frame 3.png" alt="" />
+        <h2
+          class="font-[Raleway] font-semibold text-[20px] leading-[30px] text-[#181D27] px-[20px]"
+        >
+          Explore government initiatives near you
+        </h2>
+        <p
+          class="font-[Raleway] font-medium text-[14px] leading-[24px] text-[#414651] px-[20px]"
+        >
+          Discover projects and programs happening in your community. From
+          health to infrastructure, see how the government is working to improve
+          lives around you.
+        </p>
+      </div>
+
+      <div
+        class="flex flex-col justify-center items-center text-center gap-[20px] rounded-[15px] py-[15px] px-[15px]"
+      >
+        <img src="/mobile/Frame 5.png" alt="" />
+        <h2
+          class="font-[Raleway] font-semibold text-[20px] leading-[30px] text-[#181D27] px-[20px]"
+        >
+          Stay Informed with Real-Time Updates
+        </h2>
+        <p
+          class="font-[Raleway] font-medium text-[14px] leading-[24px] text-[#414651] px-[20px]"
+        >
+          Get instant access to the latest news, announcements, and progress
+          reports from your local and state government all in one place.
+        </p>
+      </div>
+    </section>
+
+    <!-- ################################# SEC-TWO ############################### -->
+    <section
+      class="bg-[#D7FFE0] py-[40px] px-[20px] flex flex-col gap-[39px] md:hidden"
+    >
+      <div class="flex flex-col gap-[30px] justify-center items-center">
+        <h3 class="font-bold font-[Raleway] text-[14px] leading-[20px]">
+          KEY BENEFITS
+        </h3>
+        <p
+          class="font-[Raleway] font-medium text-[18px] leading-[28px] text-[#CA7F4D] px-[20px]"
+        >
+          Making Governance Accessible
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-[10px] justify-center items-center">
+        <img src="/mobile/cloud-nat-svgrepo-com.png" alt="" />
+        <p
+          class="text-[#181D27] font-semibold font-[Raleway] text-[20px] leading-[30px]"
+        >
+          Easy Feedback Channels
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-[10px] justify-center items-center">
+        <img src="/mobile/project-svgrepo-com 1.png" alt="" />
+        <p
+          class="text-[#181D27] font-semibold font-[Raleway] text-[20px] leading-[30px]"
+        >
+          Community Centered Design
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-[10px] justify-center items-center">
+        <img src="/mobile/access-context-manager-svgrepo-com.png" alt="" />
+        <p
+          class="text-[#181D27] font-semibold font-[Raleway] text-[20px] leading-[30px]"
+        >
+          Verified Government Updates
+        </p>
+      </div>
+
+      <div
+        class="flex flex-col gap-[10px] justify-center items-center text-center"
+      >
+        <img src="/mobile/Group.png" alt="" />
+        <p
+          class="text-[#181D27] font-semibold font-[Raleway] text-[20px] leading-[30px] px-[20px]"
+        >
+          Empowerment Through Awareness
+        </p>
+      </div>
+    </section>
+
+    <!-- ################################ SEC-THREE ############################### -->
+    <section
+      class="flex flex-col gap-[30px] justify-center items-center bg-[#D7FFE0] md:hidden"
+    >
+      <div
+        class="flex flex-col gap-[30px] justify-center items-center text-center"
+      >
+        <h4>PARTNERS</h4>
+        <div class="flex gap-[15px]">
+          <img src="/mobile/image.png" alt="" />
+          <img src="/mobile/image (1).png" alt="" />
+          <img src="/mobile/image (2).png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ################################ SEC-FOUR ############################### -->
+    <section
+      class="flex flex-col gap-[30px] justify-center items-center text-center py-[40px] md:hidden"
+    >
+      <h3
+        class="font-[Raleway] font-bold text-[18px] leading-[28px] text-[#CA7F4D]"
+      >
+        What People Say
+      </h3>
+
+      <div class="flex flex-col gap-[20px]">
+        <div
+          class="flex flex-col gap-[31px] py-[21px] px-[20px] rounded-[24px] bg-[#F6FFF8] shadow-[0px_2px_4px_2px_#0A0D120F]"
+        >
+          <p
+            class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#414651] px-[20px]"
+          >
+            A visual guide could be a wireframe, creative composition,
+            or information architecture. A device that enables collaboration
+            will lessen the chance of work having to be completely redone.
+          </p>
+          <div class="flex gap-[16px] pl-[30px]">
+            <img src="/mobile/profile.pic.png" alt="" />
+            <div class="flex flex-col gap-[6px] justify-center items-start">
+              <h5
+                class="font-[Raleway] font-bold text-[16px] leading-[24px] text-[#5D5A88]"
+              >
+                John Carter
+              </h5>
+              <p
+                class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#8D8BA7]"
+              >
+                Business Woman
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="flex flex-col gap-[31px] py-[21px] px-[20px] rounded-[24px] bg-[#F6FFF8] shadow-[0px_2px_4px_2px_#0A0D120F]"
+        >
+          <p
+            class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#414651] px-[20px]"
+          >
+            A visual guide could be a wireframe, creative composition,
+            or information architecture. A device that enables collaboration
+            will lessen the chance of work having to be completely redone.
+          </p>
+          <div class="flex gap-[16px] pl-[30px]">
+            <img src="/mobile/profile.pic.png" alt="" />
+            <div class="flex flex-col gap-[6px]">
+              <h5
+                class="font-[Raleway] font-bold text-[16px] leading-[24px] text-[#5D5A88]"
+              >
+                John Carter
+              </h5>
+              <p
+                class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#8D8BA7]"
+              >
+                Business Woman
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="flex flex-col gap-[31px] py-[21px] px-[20px] rounded-[24px] bg-[#F6FFF8] shadow-[0px_2px_4px_2px_#0A0D120F]"
+        >
+          <p
+            class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#414651] px-[20px]"
+          >
+            A visual guide could be a wireframe, creative composition,
+            or information architecture. A device that enables collaboration
+            will lessen the chance of work having to be completely redone.
+          </p>
+          <div class="flex gap-[16px] pl-[30px]">
+            <img src="/mobile/profile.pic.png" alt="" />
+            <div class="flex flex-col gap-[6px] justify-center items-start">
+              <h5
+                class="font-[Raleway] font-bold text-[16px] leading-[24px] text-[#5D5A88]"
+              >
+                John Carter
+              </h5>
+              <p
+                class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#8D8BA7]"
+              >
+                Business Woman
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- #############################SEC-FIVE ###############################  -->
+    <section class="py-[40px] md:hidden">
+      <div
+        class="bg-[#252B37] py-[31px] px-[15px] rounded-[27px] flex flex-col justify-center items-center text-center gap-[16px]"
+      >
+        <h4
+          class="text-[#FDFDFD] font-[Raleway] font-bold text-[18px] leading-[28px]"
+        >
+          Stay Connected. Get Involved
+        </h4>
+        <p
+          class="font-[Raleway] font-medium text-[16px] leading-[24px] text-[#F5F5F5] px-[20px]"
+        >
+          Discover local government projects, share your feedback, and get
+          real-time updates—all from one place.
+        </p>
+        <button
+          class="bg-[#CA7F4D] text-[#FDFDFD] font-[Raleway] font-medium text-[18px] leading-[28px] py-[11px] px-[73px] rounded-[6px]"
+        >
+          Sign Up
+        </button>
+      </div>
+    </section>
+
+    <!-- ######################### FOOTER ###############################  -->
+
+    <footer
+      class="bg-[#181D27] py-[40px] px-[20px] flex flex-col gap-[22px] justify-center items-center text-center md:hidden"
+    >
+      <div class="flex gap-[16px]">
+        <img src="/mobile/Facebook.png" alt="Facebook" />
+        <img src="/mobile/Twitter.png" alt="Twitter" />
+        <img src="/mobile/Instagram.png" alt="Instagram" />
+      </div>
+
+      <div class="flex gap-[40px]">
+        <a
+          href="#"
+          class="font-[Raleway] font-normal text-[14px] leading-[20px] text-[#D5D7DA]"
+          >Features</a
+        >
+        <a
+          href="#"
+          class="font-[Raleway] font-normal text-[14px] leading-[20px] text-[#D5D7DA]"
+          >Testimonials</a
+        >
+      </div>
+      <p
+        class="font-[Raleway] font-normal text-[14px] leading-[20px] text-[#D5D7DA]"
+      >
+        Copyright © 2023 BRIX Templates | All Rights Reserved
+      </p>
+    </footer>
+
+    <!-- ########################################### DESKTOP ####################################### -->
+
+    <nav
+      class="hidden md:flex items-center justify-between items-start max-w-[1440px] w-full bg-[#FCFFFD] py-[16px] px-[100px] fixed"
+    >
+      <div>
+        <img src="/Desktop/Frame 4.png" alt="" />
+      </div>
+
+      <div class="flex justify-between w-[218px]">
+        <a
+          href="#"
+          class="font-[Raleway] font-medium text-[18px] text-[#181D27] leading-[28px]"
+          >Features</a
+        >
+        <a
+          href="#"
+          class="font-[Raleway] font-medium text-[18px] text-[#181D27] leading-[28px]"
+          >Testimonials</a
+        >
+      </div>
+
+      <div class="flex justtify-between gap-[16px] items-center w-[367.77px]">
+        <button class="font-[Raleway] font-medium text-[18px] text-[#181D27]">
+          English
+        </button>
+        <img src="/Desktop/arrow-down.png" alt="" />
+        <div class="flex gap-[16px] justify-center items-center">
+          <button
+            class="font-[Raleway] font-medium text-[18px] text-[#FFFFFF] bg-[#039122] py-[11px] px-[42px] rounded-[6px]"
+          >
+            Sign Up
+          </button>
+          <button
+            class="font-[Raleway] font-medium text-[18px] text-[#CA7F4D] py-[11px] rounded-[6px]"
+          >
+            Sign In
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ########################### HEADER ################################# -->
+    <header
+      class="hidden md:flex flex-col gap-[10px] bg-[url(Desktop/desktop.bg-image.png)] bg-cover bg-center w-[1340px] w-full m-auto h-[681px]"
+    >
+      <img
+        src="/Desktop/Frame 42.png"
+        alt=""
+        class="fixed z-20 top-[600px] right-[250px]"
+      />
+      <div
+        class="flex flex-col gap-[24px] justify-center items-start pt-[130px]"
+      >
+        <h1
+          class="text-[60px] font-bold font-[Raleway] leading-[72px] text-[#DDFDE4] w-[785px] pl-[30px]"
+        >
+          Empowering Citizens, Strengthening Governance in
+          <span
+            class="bg-[#CA7F4D] rounded-[11px] py-[2px] px-[10px] text-bold font-[Raleway] text-[50px]"
+            >Ekiti</span
+          >
+        </h1>
+        <p
+          class="text-[#DDFDE4] font-[Raleway] font-medium text-[24px] leading-[32px] w-[649px] pl-[30px]"
+        >
+          Building a transparent, inclusive Ekiti where public services are
+          accessible and citizens play an active role in governance.
+        </p>
+
+        <div class="flex gap-[16px] pl-[30px]">
+          <button
+            class="text-[#FFFFFF] font-[Raleway] text-[18px] leading-[28px] font-medium py-[11px] px-[42px] rounded-[6px] bg-[#039122]"
+          >
+            Sign Up
+          </button>
+          <button
+            class="text-[#CA7F4D] border-[1px] py-[11px] px-[42px] rounded-[6px] font-[Raleway] font-medium text-[18px] leading-[28px]"
+          >
+            Sign In
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ############################# SEC-ONE ##################################  -->
+    <section
+      class="hidden md:flex flex-col justify-center items-center gap-[96px] w-[1242px] py-[200px]"
+    >
+      <div
+        class="flex flex-col gap-[30px] justify-center items-center text-center"
+      >
+        <h4 class="font-[Raleway] font-bold text-[16px] leading-[100px]">
+          FEATURES
+        </h4>
+        <p
+          class="text-[#CA7F4D] font-[Raleway] font-bold text-[48px] leading-[60px] w-[932px] text-center"
+        >
+          Your Gateway to Smarter Civic Engagement
+        </p>
+        <p
+          class="text-[#414651] font-[Raleway] font-medium text-[20px] leading-[30px] w-[621px]"
+        >
+          Explore local initiatives, share feedback, and get real-time
+          updates—all in one simple app.
+        </p>
+      </div>
+
+      <div class="flex justify-between w-[1242px] px-[30px]">
+        <div class="flex flex-col gap-[20px]">
+          <div class="flex flex-col justify-center items-start gap-[30px]">
+            <img src="/Desktop/laptop-share-svgrepo-com 1.png" alt="" />
+            <h3
+              class="font-[Raleway] font-semibold text-[24px] leading-[32px] text-[#181D27]"
+            >
+              Share your experience & feedback
+            </h3>
+            <p
+              class="w-[598px] font-[Raleway] font-medium text-[16px] leading-[24px] text-[#474A47]"
+            >
+              Your voice matters. Tell us what’s working and what needs
+              attention—your feedback helps shape better policies and services.
+            </p>
+          </div>
+
+          <div class="flex flex-col justify-center items-start gap-[30px]">
+            <img src="/Desktop/search-svgrepo-com (1) 1.png" alt="" />
+            <h3
+              class="font-[Raleway] font-semibold text-[24px] leading-[32px] text-[#181D27]"
+            >
+              Explore government initiatives near you
+            </h3>
+            <p
+              class="w-[598px] font-[Raleway] font-medium text-[16px] leading-[24px] text-[#474A47]"
+            >
+              Discover projects and programs happening in your community. From
+              health to infrastructure, see how the government is working to
+              improve lives around you.
+            </p>
+          </div>
+
+          <div class="flex flex-col justify-center items-start gap-[30px]">
+            <img src="/Desktop/Group 5.png" alt="" />
+            <h3
+              class="font-[Raleway] font-semibold text-[24px] leading-[32px] text-[#181D27]"
+            >
+              Stay Informed with Real-Time Updates
+            </h3>
+            <p
+              class="w-[598px] font-[Raleway] font-medium text-[16px] leading-[24px] text-[#474A47]"
+            >
+              Get instant access to the latest news, announcements, and progress
+              reports from your local and state government all in one place.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <img src="/Desktop/Frame 34 (1).png" alt="" />
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col gap-[30px] justify-center items-center w-[1242px]"
+      >
+        <h3
+          class="font-bold font-[Raleway] text-[16px] leading-[100%] text-[#252B37]"
+        >
+          KEY BENEFITS
+        </h3>
+        <p
+          class="font-[Raleway] font-medium text-[48px] leading-[60px] text-[#CA7F4D] text-center"
+        >
+          Making Governance Accessible
+        </p>
+      </div>
+
+      <div class="flex gap-[15px]">
+        <div
+          class="flex flex-col gap-[10px] justify-center items-center w-[293px] rounded-[15px] py-[15px]"
+        >
+          <img src="/mobile/cloud-nat-svgrepo-com.png" alt="" />
+          <h4
+            class="text-[#181D27] font-semibold font-[Raleway] text-[20px] leading-[30px]"
+          >
+            Easy Feedback Channels
+          </h4>
+          <p
+            class="font-[Raleway] font-medium text-[16px] leading-[24px] text-[#414651]"
+          >
+            Share your thoughts or concerns directly your voice helps shape
+            better governance.
+          </p>
+        </div>
+
+        <div
+          class="flex flex-col gap-[10px] justify-center items-center w-[293px] rounded-[15px] py-[15px]"
+        >
+          <img src="/mobile/project-svgrepo-com 1.png" alt="" />
+          <h4
+            class="text-[#181D27] font-semibold font-[Raleway] text-[20px] leading-[30px]"
+          >
+            Community Centered Design
+          </h4>
+          <p
+            class="font-[Raleway] font-medium text-[16px] leading-[24px] text-[#414651]"
+          >
+            Built with citizens in mind, our platform is intuitive, accessible,
+            and made for everyday use.
+          </p>
+        </div>
+
+        <div
+          class="flex flex-col gap-[10px] justify-center items-center w-[293px] rounded-[15px] py-[15px]"
+        >
+          <img src="/mobile/access-context-manager-svgrepo-com.png" alt="" />
+          <h4
+            class="text-[#181D27] font-semibold font-[Raleway] text-[20px] leading-[30px]"
+          >
+            Verified Government Updates
+          </h4>
+          <p
+            class="font-[Raleway] font-medium text-[16px] leading-[24px] text-[#414651]"
+          >
+            No rumors—just accurate, real-time information from trusted official
+            sources.
+          </p>
+        </div>
+
+        <div
+          class="flex flex-col gap-[10px] justify-center items-center text-center w-[293px] rounded-[15px] py-[15px]"
+        >
+          <img src="/mobile/Group.png" alt="" />
+          <h4
+            class="text-[#181D27] font-semibold font-[Raleway] text-[20px] leading-[30px] px-[20px]"
+          >
+            Empowerment Through Awareness
+          </h4>
+          <p
+            class="font-[Raleway] font-medium text-[16px] leading-[24px] text-[#414651]"
+          >
+            Know what’s happening, why it matters, and how you can be part of
+            the change.
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col gap-[24px] justify-center items-center text-center"
+      >
+        <h3
+          class="font-[Raleway] font-bold text-[16px] leading-[100%] text-[#252B37]"
+        >
+          PARTNERS
+        </h3>
+
+        <div class="flex justify-between w-[1209px]">
+          <img src="/Desktop/image.png" alt="" />
+          <img src="/Desktop/image (1).png" alt="" />
+          <img src="/Desktop/image (2).png" alt="" />
+          <img src="/Desktop/image (3).png" alt="" />
+          <img src="/Desktop/image (4).png" alt="" />
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col justify-center items-center text-center gap-[30px]"
+      >
+        <h3
+          class="font-[Raleway] font-bold text-[48px] leading-[60px] text-[#CA7F4D]"
+        >
+          What People Say
+        </h3>
+
+        <div class="flex flex gap-[20px]">
+          <div
+            class="flex flex-col gap-[50px] py-[41px] px-[40px] rounded-[24px] bg-[#F6FFF8] shadow-[0px_2px_4px_2px_#0A0D120F]"
+          >
+            <p
+              class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#414651] px-[20px]"
+            >
+              A visual guide could be a wireframe, creative composition,
+              or information architecture. A device that enables collaboration
+              will lessen the chance of work having to be completely redone.
+            </p>
+            <div class="flex gap-[16px]">
+              <img src="/mobile/profile.pic.png" alt="" />
+              <div class="flex flex-col gap-[6px] justify-center items-start">
+                <h5
+                  class="font-[Raleway] font-bold text-[16px] leading-[24px] text-[#5D5A88]"
+                >
+                  John Carter
+                </h5>
+                <p
+                  class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#8D8BA7]"
+                >
+                  Business Woman
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col gap-[50px] py-[41px] px-[40px] rounded-[24px] bg-[#F6FFF8] shadow-[0px_2px_4px_2px_#0A0D120F]"
+          >
+            <p
+              class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#414651] px-[20px]"
+            >
+              A visual guide could be a wireframe, creative composition,
+              or information architecture. A device that enables collaboration
+              will lessen the chance of work having to be completely redone.
+            </p>
+            <div class="flex gap-[16px]">
+              <img src="/mobile/profile.pic.png" alt="" />
+              <div class="flex flex-col gap-[6px]">
+                <h5
+                  class="font-[Raleway] font-bold text-[16px] leading-[24px] text-[#5D5A88]"
+                >
+                  John Carter
+                </h5>
+                <p
+                  class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#8D8BA7]"
+                >
+                  Business Woman
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col gap-[50px] py-[41px] px-[40px] rounded-[24px] bg-[#F6FFF8] shadow-[0px_2px_4px_2px_#0A0D120F]"
+          >
+            <p
+              class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#414651] px-[20px]"
+            >
+              A visual guide could be a wireframe, creative composition,
+              or information architecture. A device that enables collaboration
+              will lessen the chance of work having to be completely redone.
+            </p>
+            <div class="flex gap-[16px]">
+              <img src="/mobile/profile.pic.png" alt="" />
+              <div class="flex flex-col gap-[6px] justify-center items-start">
+                <h5
+                  class="font-[Raleway] font-bold text-[16px] leading-[24px] text-[#5D5A88]"
+                >
+                  John Carter
+                </h5>
+                <p
+                  class="font-[Raleway] font-normal text-[16px] leading-[24px] text-[#8D8BA7]"
+                >
+                  Business Woman
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ############################# SEC-TWO ################################### -->
+    <section
+      class="hidden md:flex items-center rounded-[23px] bg-[#252B37] w-[1242px] w-full h-[403px] relative"
+    >
+      <div
+        class="py-[31px] px-[15px] rounded-[27px] flex flex-col items-start gap-[16px] w-[496px] px-[65px]"
+      >
+        <h4
+          class="text-[#FDFDFD] font-[Raleway] font-bold text-[48px] leading-[48px]"
+        >
+          Stay Connected. Get Involved
+        </h4>
+        <p
+          class="font-[Raleway] font-medium text-[24px] leading-[32px] text-[#F5F5F5]"
+        >
+          Discover local government projects, share your feedback, and get
+          real-time updates—all from one place.
+        </p>
+        <button
+          class="bg-[#CA7F4D] text-[#FDFDFD] font-[Raleway] font-medium text-[18px] leading-[28px] py-[11px] px-[73px] rounded-[6px]"
+        >
+          Sign Up
+        </button>
+      </div>
+
+      <div class="">
+        <img
+          src="/Desktop/Image (5).png"
+          alt=""
+          class="absolute right-[50px] bottom-[0px]"
+        />
+      </div>
+    </section>
+
+    <!--  ######################## FOOTER ################################### -->
+
+    <footer
+      class="hidden md:flex justify-between bg-[#181D27] w-[1242px] md:m-auto md:mt-[40px] md:w-full items-center md:h-[162px] px-[70px]"
+    >
+      <div>
+        <p
+          class="font-[Raleway] font-normal text-[14px] leading-[20px] text-[#D5D7DA]"
+        >
+          Copyright © 2023 BRIX Templates | All Rights Reserved
+        </p>
+      </div>
+
+      <div class="flex justify-between w-[218px]">
+        <a
+          href="#"
+          class="font-[Raleway] font-medium text-[18px] text-[#D5D7DA] leading-[28px]"
+          >Features</a
+        >
+        <a
+          href="#"
+          class="font-[Raleway] font-medium text-[18px] text-[#D5D7DA] leading-[28px]"
+          >Testimonials</a
+        >
+      </div>
+      <div class="flex gap-[16px]">
+        <img src="/Desktop/Facebook.png" alt="" />
+        <img src="/Desktop/Group.png" alt="" />
+        <img src="/Desktop/Instagram.png" alt="" />
+      </div>
+    </footer>
+  </body>
+</html>
